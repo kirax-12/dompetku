@@ -1,5 +1,7 @@
 # DompetKu — Aplikasi Keuangan Pribadi v2
 
+**Demo live:** https://kirax-12.github.io/dompetku/
+
 Aplikasi web statis satu file buat mencatat keuangan pribadi: pemasukan, pengeluaran, grafik mingguan, dan target tabungan. Dibangun dengan gaya neo-brutalism Remike (cream `#FFF8EC`, border 2px hitam, hard shadow, Space Grotesk + Space Mono + Caveat).
 
 ## Cara Pakai
